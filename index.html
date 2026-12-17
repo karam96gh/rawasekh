@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1929">
+  <meta name="description" content="موقع تدريبي لشركة رواسخ للمقاولات العامة في حلب. تعرّف على خدمات البناء والإكساء ومشاريعنا السكنية والتجارية.">
+  <title>رواسخ | للمقاولات العامة</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/NotoSansArabic-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- رموز مشتركة تُستخدم في أكثر من قسم -->
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7zm0 0v6h5M9 12h6m-6 4h4"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c1 9 8 16 17 17a2 2 0 0 0 2-2v-3l-5-2-2 2a16 16 0 0 1-7-7l2-2-2-5Z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  </svg>
+
+  <header id="header">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="رواسخ، الصفحة الرئيسية">
+        <img src="assets/mark.svg" width="56" height="56" alt="">
+        <span>رواسخ<small>للمقاولات العامة</small></span>
+      </a>
+      <nav id="nav" aria-label="القائمة الرئيسية">
+        <a class="current" href="#home">الرئيسية</a>
+        <a href="#about">من نحن</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#projects">مشاريعنا</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+      <button class="btn quote" data-quote><svg><use href="#doc"/></svg>طلب عرض سعر</button>
+      <button class="menu" aria-label="فتح القائمة" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- الواجهة ومعرض الصور -->
+    <section id="home" class="hero" aria-label="أبرز مشاريع رواسخ" aria-roledescription="عرض شرائح">
+      <div class="scenes" aria-hidden="true">
+        <img class="scene active" src="assets/building.webp" fetchpriority="high" alt="">
+        <img class="scene" src="assets/homes.webp" alt="">
+        <img class="scene" src="assets/offices.webp" alt="">
+      </div>
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="eyebrow">شركة رواسخ للمقاولات العامة</p>
+          <h1>نبني بثقة،<br><span>ونعمّر بإتقان</span></h1>
+          <p class="lead">من الأساسات حتى تسليم المفتاح، ننفّذ المشاريع السكنية والتجارية في سوريا بخبرة تمتد إلى 18 عاماً.</p>
+          <div class="actions">
+            <a class="btn" href="#projects"><svg><use href="#grid"/></svg>استكشف مشاريعنا</a>
+            <a class="btn outline" href="#contact"><svg><use href="#phone"/></svg>تواصل معنا</a>
+          </div>
+        </div>
+        <div class="slidebar">
+          <button class="place" aria-live="polite" aria-label="تفاصيل مشروع أبراج الشهباء">
+            <svg><use href="#pin"/></svg><span>أبراج الشهباء، حلب</span>
+          </button>
+          <a class="scroll" href="#numbers" aria-label="انتقل إلى أرقام الشركة"><span></span></a>
+          <div class="controls" dir="ltr">
+            <button class="circle" id="next" aria-label="الصورة التالية"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+            <button class="circle" id="prev" aria-label="الصورة السابقة"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+            <strong id="number">01</strong><div class="track"><div></div></div><span>03</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="numbers" aria-label="رواسخ بالأرقام">
+      <div class="wrap numbers">
+        <div class="stat">
+          <svg viewBox="0 0 48 48"><path d="M6 31v-3a18 18 0 0 1 12-17M30 11a18 18 0 0 1 12 17v3M12 25q1-5 5-7M31 18q4 2 5 7M5 31h38l2 6q-21 6-42 0z"/><path class="accent" d="M21 24 19 8h10l-2 16"/></svg>
+          <div><strong dir="ltr"><span>18</span>+</strong>عاماً من الخبرة</div>
+        </div>
+        <div class="stat">
+          <svg viewBox="0 0 48 48"><path d="M3 42h42M7 42V15l19-9v36m0-25 14 5v20M13 19v3m6-6v3m-6 8v3m6-6v3m-6 8v2m6-5v3"/><path class="accent" d="M32 26h2m-2 6h2m-2 6h2"/></svg>
+          <div><strong dir="ltr"><span>120</span>+</strong>مشروعاً منجزاً</div>
+        </div>
+        <div class="stat">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="16" r="7"/><path d="M12 41v-4a12 11 0 0 1 24 0v4zM12 12a6 6 0 1 0 1 11M35 12a6 6 0 1 1 0 11"/><path class="accent" d="M10 28q-8 2-8 10h5m31-10q8 2 8 10h-5"/></svg>
+          <div><strong dir="ltr"><span>65</span>+</strong>مهندساً وفنياً</div>
+        </div>
+        <div class="stat">
+          <svg viewBox="0 0 48 48"><path d="M38 19c0 10-14 24-14 24S10 29 10 19a14 14 0 0 1 28 0Z"/><circle class="accent" cx="24" cy="19" r="5.5"/></svg>
+          <div><strong dir="ltr"><span>6</span></strong>محافظات سورية</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section split" id="about">
+      <div class="picture reveal"><img src="assets/team.webp" loading="lazy" alt="مهندسان يراجعان المخططات في موقع البناء"></div>
+      <div class="copy reveal">
+        <p class="eyebrow">من نحن</p>
+        <h2>من حلب بدأنا</h2>
+        <p>انطلقت رواسخ عام 2008 بفريق هندسي صغير ينفّذ الأبنية السكنية في حلب. واليوم نعمل مع أصحاب المنازل والمستثمرين على مشاريع تمتد من تجديد شقّة إلى بناء مجمّع تجاري متكامل.</p>
+        <p>نبدأ بزيارة الموقع ومراجعة المخططات معك، ثم نحدّد كميات المواد وكلفة كل مرحلة. وخلال التنفيذ، يطلعك مهندس المشروع على تقدّم العمل بالصور والتقارير.</p>
+        <button class="btn dark" data-quote>اطلب عرض سعر</button>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap section split">
+        <div class="reveal">
+          <p class="eyebrow">خدماتنا</p>
+          <h2>كيف ننفّذ مشروعك؟</h2>
+          <p>اختر المرحلة التي تحتاجها لمعرفة تفاصيل الأعمال التي يتولّاها فريقنا.</p>
+        </div>
+        <div class="services reveal">
+          <details open><summary>دراسة المشروع والتخطيط</summary><p>نعاين الأرض ونراجع المخططات المعمارية والإنشائية، ونعدّ جدول الكميات وتقدير التكاليف والبرنامج الزمني للتنفيذ.</p></details>
+          <details><summary>أعمال البناء والهيكل</summary><p>ننظّم أعمال الحفر وصبّ الأساسات، وننفّذ الأعمدة والأسقف والجدران مع فحص التسليح والخرسانة وتوثيق كل مرحلة.</p></details>
+          <details><summary>الإكساء والتشطيبات</summary><p>ننسّق تمديدات المياه والكهرباء والعزل، ثم نركّب الأرضيات والأسقف والأبواب وننفّذ الدهانات والواجهات وفق عيّنات تعتمدها مسبقاً.</p></details>
+          <details><summary>الترميم وإعادة التأهيل</summary><p>نفحص حالة المبنى ونحدّد التدخلات اللازمة بالتعاون مع المهندس المختص، من معالجة الرطوبة وتجديد الشبكات إلى ترميم الحجر والواجهات.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <div class="section-top reveal">
+        <div><p class="eyebrow">مشاريعنا</p><h2>من أعمال رواسخ</h2></div>
+        <div class="filters" role="group" aria-label="تصفية المشاريع">
+          <button aria-pressed="true">الكل</button>
+          <button aria-pressed="false">سكني</button>
+          <button aria-pressed="false">تجاري</button>
+          <button aria-pressed="false">إكساء</button>
+        </div>
+      </div>
+      <div class="gallery reveal"></div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap section split">
+        <div class="reveal">
+          <p class="eyebrow">تواصل معنا</p>
+          <h2>ما المشروع الذي تخطّط له؟</h2>
+          <p>حدّد نوع المشروع ومساحته والأعمال المطلوبة لتحضير طلب عرض سعر.</p>
+          <button class="btn" data-quote><svg><use href="#doc"/></svg>طلب عرض سعر</button>
+        </div>
+        <address class="reveal">
+          <p><svg><use href="#pin"/></svg>حلب، حيّ الفرقان، شارع الجامعة</p>
+          <p><svg><use href="#phone"/></svg><bdi dir="ltr">+963 21 000 0000</bdi></p>
+          <p><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm0 0 10 8L22 5"/></svg>info@rawasekh.example</p>
+          <p><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/></svg>السبت إلى الخميس، 9 صباحاً حتى 5 مساءً</p>
+        </address>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#home"><img src="assets/mark.svg" width="44" height="44" alt="">رواسخ</a><p>مشروع تدريبي · الشركة والمشاريع وبيانات التواصل افتراضية.</p></div></footer>
+
+  <!-- نافذتا تفاصيل المشروع وطلب السعر -->
+  <dialog id="project" aria-labelledby="project-name">
+    <button class="circle close" aria-label="إغلاق"><svg><use href="#close"/></svg></button>
+    <img class="cover" alt="">
+    <div class="panel">
+      <p class="eyebrow" id="project-type"></p>
+      <h2 id="project-name"></h2>
+      <p id="description"></p>
+      <button class="btn" data-quote>طلب عرض لمشروع مشابه</button>
+    </div>
+  </dialog>
+  <dialog id="quote" aria-labelledby="quote-title">
+    <button class="circle close" aria-label="إغلاق"><svg><use href="#close"/></svg></button>
+    <div class="panel">
+      <h2 id="quote-title">طلب عرض سعر</h2>
+      <p>نموذج تدريبي ينشئ نسخة من الطلب على جهازك فقط.</p>
+      <form>
+        <label>نوع المشروع
+          <select name="type"><option>سكني</option><option>تجاري</option><option>إكساء</option><option>ترميم</option></select>
+        </label>
+        <label>المساحة التقريبية (م²)<input name="area" type="number" min="1" max="10000000" placeholder="250" required></label>
+        <label class="wide">موقع المشروع<input name="city" placeholder="المدينة والحيّ" maxlength="90" pattern=".*\S.*" required></label>
+        <label class="wide">تفاصيل الأعمال المطلوبة<textarea name="work" rows="3" maxlength="1200" placeholder="مثلاً، بناء طابقين مع إكساء كامل" required></textarea></label>
+        <button class="btn wide">معاينة الطلب</button>
+      </form>
+      <div id="draft" hidden>
+        <pre></pre>
+        <div class="actions">
+          <button class="btn" id="save">تنزيل الطلب</button>
+          <button class="btn dark" id="edit">تعديل</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
